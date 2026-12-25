@@ -88,7 +88,7 @@ Abra `http://127.0.0.1:8000/`. O servidor é local e de leitura, não infraestru
 - [Metodologia financeira](docs/finance.md) e [metodologia territorial](docs/territorial.md).
 - [Modelos e validação temporal](docs/models.md).
 - [Importação, exportação e Power BI](docs/importacao_integracao.md).
-- [Relatório de validação da versão](docs/validation_report.md) e evidências da execução.
+- [Relatório de validação da versão](docs/validation_report.md) e [verificação pública do GitHub Pages](docs/public_pages_qa.json).
 
 A margem do período é lucro dividido por receita, não a média das margens mensais. O ponto de equilíbrio EBITDA não significa lucro líquido zero nem equilíbrio de caixa. O diagnóstico não estabelece causalidade. Os intervalos exploratórios e as métricas obtidas na base artificial não validam desempenho futuro de empresas reais.
 

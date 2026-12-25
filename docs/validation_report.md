@@ -114,3 +114,9 @@ de cenários restaura parâmetros locais e não modifica o histórico.
 
 SHA-256 do HTML final testado:
 `e0de0a23a91ce61fd329dc5a80801400c84efb739d911cf9a94fc5dc3bf9b1ea`.
+
+## Verificação do GitHub Pages
+
+Em 25/12/2026, o site público respondeu HTTP 200 em uma sessão sem autenticação. A verificação adicional registrou **7/7 grupos aprovados**, sem erros JavaScript: HTML idêntico aos bytes testados, filtros, gráficos (inclusive 27 UFs), legenda, CSV, simuladores, responsividade móvel e imagens públicas. A capa e o GIF foram recuperados por HTTPS e decodificados no navegador. [Evidência da sessão pública](public_pages_qa.json).
+
+Endereço: https://callout84.github.io/Corporate-Turnaround-Intelligence/

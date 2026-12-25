@@ -3,7 +3,7 @@
 Uso: python scripts/qa_public_pages.py https://usuario.github.io/projeto/
 """
 from pathlib import Path
-import argparse, hashlib, json, math, urllib.parse, os
+import argparse, hashlib, json, math, urllib.parse, urllib.request, os
 from playwright.sync_api import sync_playwright
 from qa_browser import ROOT, browser_launch, ready, chart_data, no_overflow, click_tab, select_distinct
 
@@ -25,7 +25,17 @@ def run(url: str, *, browser_proxy=None):
             if os.environ.get('CTI_CHROMIUM'): kwargs['executable_path']=os.environ['CTI_CHROMIUM']
             b=p.chromium.launch(headless=True,**kwargs)
         else: b=browser_launch(p)
-        c=b.new_context(viewport={'width':1920,'height':1080},accept_downloads=True)
+        # Headless browser may not inherit the trusted CA of the execution proxy.
+        # In proxy mode, verify HTTPS and exact release bytes independently using
+        # the system TLS store before running the interactive Chromium check.
+        if browser_proxy:
+            with urllib.request.urlopen(root,timeout=60) as response:
+                body=response.read()
+                assert response.status==200
+                assert hashlib.sha256(body).hexdigest()==hashlib.sha256((ROOT/'index.html').read_bytes()).hexdigest()
+            result['transport']='HTTPS bytes verified via system trust; browser uses execution-environment proxy'
+            result['system_client_sha256']=hashlib.sha256(body).hexdigest()
+        c=b.new_context(viewport={'width':1920,'height':1080},accept_downloads=True,ignore_https_errors=bool(browser_proxy))
         assert c.cookies()==[]
         page=c.new_page()
         errors=[];page.on('pageerror',lambda e:errors.append(str(e)))
@@ -35,7 +45,9 @@ def run(url: str, *, browser_proxy=None):
             assert page.url.rstrip('/')==root.rstrip('/'),page.url
             ready(page)
             expected=hashlib.sha256((ROOT/'index.html').read_bytes()).hexdigest()
-            actual=hashlib.sha256(response.body()).hexdigest()
+            # A 15MB navigation exceeds the default DevTools response buffer.
+            # The system HTTPS client already retrieved and compared those bytes.
+            actual=result.get('system_client_sha256') or hashlib.sha256(response.body()).hexdigest()
             assert expected==actual,(expected,actual)
             assert 'dados sintéticos' in page.locator('body').inner_text().lower()
             assert 'offline' in page.locator('#mode').inner_text().lower()
@@ -77,12 +89,22 @@ def run(url: str, *, browser_proxy=None):
         def assets():
             outputs=[]
             for file in ('assets/cover.png','assets/demo.gif'):
-                response=c.request.get(urllib.parse.urljoin(root,file),timeout=30000)
-                assert response.ok,(file,response.status)
-                received=response.body()
+                asset_url=urllib.parse.urljoin(root,file)
+                with urllib.request.urlopen(asset_url,timeout=45) as response:
+                    received=response.read()
+                    status=response.status
+                    mime=response.headers.get('content-type','')
+                assert status==200,(file,status)
                 assert hashlib.sha256(received).hexdigest()==hashlib.sha256((ROOT/file).read_bytes()).hexdigest(),file
-                assert response.headers.get('content-type','').startswith('image/'),response.headers
-                outputs.append({'asset':file,'bytes':len(received),'status':response.status})
+                assert mime.startswith('image/'),mime
+                # A fresh browser page renders the publicly hosted image itself.
+                image_page=c.new_page()
+                asset_response=image_page.goto(asset_url,wait_until='load',timeout=60000)
+                assert asset_response.status==200
+                dims=image_page.locator('img').first.evaluate('e=>[e.naturalWidth,e.naturalHeight]')
+                assert min(dims)>0,dims
+                image_page.close()
+                outputs.append({'asset':file,'bytes':len(received),'status':status,'decoded_dimensions':dims})
             return outputs
         check('Capa e GIF públicos, bytes idênticos',assets)
         def mobile():

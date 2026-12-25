@@ -1,0 +1,86 @@
+{
+  "url": "https://callout84.github.io/Corporate-Turnaround-Intelligence/",
+  "checks": [
+    {
+      "name": "HTML público sem autenticação, bytes idênticos ao release",
+      "status": "PASS",
+      "detail": {
+        "status": 200,
+        "sha256": "e0de0a23a91ce61fd329dc5a80801400c84efb739d911cf9a94fc5dc3bf9b1ea",
+        "title": "Corporate Turnaround Intelligence | Simulação educacional",
+        "login": false
+      }
+    },
+    {
+      "name": "Plotly, mapa e filtros sincronizados",
+      "status": "PASS",
+      "detail": {
+        "plotly": true,
+        "series": 4,
+        "UFs": 27,
+        "empresa_e_periodo": "atualizaram os gráficos"
+      }
+    },
+    {
+      "name": "Legenda clicável e exportação CSV no site",
+      "status": "PASS",
+      "detail": {
+        "legenda": "alternada",
+        "csv": "cti-E002-2021-01-2026-11.csv",
+        "bytes": 95520
+      }
+    },
+    {
+      "name": "Simulador rápido/avançado público",
+      "status": "PASS",
+      "detail": {
+        "antes": 669595.3858608726,
+        "depois": 1140612.7736895,
+        "avancado": 1140612.7736895
+      }
+    },
+    {
+      "name": "Capa e GIF públicos, bytes idênticos",
+      "status": "PASS",
+      "detail": [
+        {
+          "asset": "assets/cover.png",
+          "bytes": 91438,
+          "status": 200,
+          "decoded_dimensions": [
+            1600,
+            900
+          ]
+        },
+        {
+          "asset": "assets/demo.gif",
+          "bytes": 3864786,
+          "status": 200,
+          "decoded_dimensions": [
+            1920,
+            1080
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Responsividade pública móvel",
+      "status": "PASS",
+      "detail": {
+        "innerWidth": 390,
+        "docWidth": 390,
+        "bodyWidth": 390,
+        "docHeight": 2852
+      }
+    },
+    {
+      "name": "Sem erros JavaScript",
+      "status": "PASS",
+      "detail": []
+    }
+  ],
+  "public_session": true,
+  "transport": "HTTPS bytes verified via system trust; browser uses execution-environment proxy",
+  "system_client_sha256": "e0de0a23a91ce61fd329dc5a80801400c84efb739d911cf9a94fc5dc3bf9b1ea",
+  "html_sha256": "e0de0a23a91ce61fd329dc5a80801400c84efb739d911cf9a94fc5dc3bf9b1ea"
+}
