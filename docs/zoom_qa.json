@@ -1,0 +1,23 @@
+{
+  "html_sha256": "e0de0a23a91ce61fd329dc5a80801400c84efb739d911cf9a94fc5dc3bf9b1ea",
+  "viewport": "1920x1080",
+  "source": "browser_qa.json",
+  "check": {
+    "name": "Zoom por arraste e redefinição dos eixos",
+    "status": "PASS",
+    "detail": {
+      "antes": [
+        "2025-12-13 15:59:35.3636",
+        "2026-11-19 08:00:24.6364"
+      ],
+      "zoom": [
+        "2026-02-19 18:24:56.6638",
+        "2026-08-26 00:06:09.5466"
+      ],
+      "restaurado": [
+        "2025-12-13 15:59:35.3636",
+        "2026-11-19 08:00:24.6364"
+      ]
+    }
+  }
+}

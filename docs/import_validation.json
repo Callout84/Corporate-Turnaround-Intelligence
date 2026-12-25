@@ -1,0 +1,30 @@
+{
+  "status": "ok",
+  "natureza": "Dados sintéticos — Simulação educacional",
+  "validated_at_utc": "2026-12-25T11:17:47.426802+00:00",
+  "connection_mode": "sqlite_read_only",
+  "database_modified": false,
+  "file": "monthly.csv",
+  "separator": ",",
+  "required_columns": [
+    "company_id",
+    "period",
+    "net_revenue",
+    "net_profit"
+  ],
+  "columns_checked": 89,
+  "rows_read": 1420,
+  "rows_validated": 1420,
+  "matched_unique_keys": 1420,
+  "reference_rows": 1420,
+  "coverage_pct": 100.0,
+  "compared_matching_fields": 126380,
+  "numeric_tolerance": {
+    "absolute": 1e-08,
+    "relative": 1e-12
+  },
+  "error_count": 0,
+  "errors_by_code": {},
+  "issue_examples": [],
+  "note": "Compara o CSV ao snapshot local; não importa nem altera dados. Recortes são aceitos. Não valida dados de empresas reais."
+}

@@ -1,0 +1,11 @@
+{
+  "signature": {
+    "seed": 42,
+    "generator_sha256": "ccfb6c0db84d00fa7f6131a252ca8647f38d46ff85cc4a0407c6c04087de7a36"
+  },
+  "files": {
+    "companies.csv": "cc24cac3715f143cc498f07d787d0181548b273820cce8dfc58f9131ed2116d9",
+    "monthly.csv": "049da725282c638e565e59cef525aacac42373b00f8a051d5a89bcec809fc4c4",
+    "audit.csv": "7d5c03e2f857e7ac955d7da3bd37c66bda3770d9f41d389800b69e8f419a1a0f"
+  }
+}

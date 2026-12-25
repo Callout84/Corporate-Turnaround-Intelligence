@@ -1,0 +1,196 @@
+{
+  "financial": {
+    "rows": 1420,
+    "formulas": 21,
+    "values": 29820,
+    "max_absolute_errors": {
+      "net_revenue": 0.0,
+      "cogs": 0.0,
+      "opex": 0.0,
+      "gross_profit": 0.0,
+      "ebitda": 0.0,
+      "ebit": 0.0,
+      "ebt": 0.0,
+      "net_profit": 0.0,
+      "net_margin": 0.0,
+      "gross_margin": 0.0,
+      "operating_margin": 0.0,
+      "ebitda_margin": 0.0,
+      "current_assets": 0.0,
+      "total_assets": 0.0,
+      "working_capital": 0.0,
+      "current_ratio": 0.0,
+      "total_liabilities": 0.0,
+      "debt_ratio": 0.0,
+      "balance_difference": 0.0,
+      "break_even": 0.0,
+      "inventory_turnover": 0.0
+    }
+  },
+  "payload": {
+    "rows": 1420,
+    "fields": 21,
+    "values": 29820
+  },
+  "models": {
+    "detail_rows": 6080,
+    "metric_groups": 16,
+    "metric_values": 48,
+    "forecast_rows": 240,
+    "metrics": [
+      {
+        "split": "desenvolvimento",
+        "target": "revenue",
+        "model": "sazonal_ingenuo",
+        "n": 480,
+        "MAE": 182897.82660416668,
+        "RMSE": 270347.7512407285,
+        "normalized_MAE": 0.05203860109249412
+      },
+      {
+        "split": "desenvolvimento",
+        "target": "revenue",
+        "model": "ultimo_valor",
+        "n": 480,
+        "MAE": 320713.62141666666,
+        "RMSE": 474872.1016929579,
+        "normalized_MAE": 0.09891295272089548
+      },
+      {
+        "split": "desenvolvimento",
+        "target": "revenue",
+        "model": "ridge",
+        "n": 480,
+        "MAE": 139558.48187615952,
+        "RMSE": 191056.16374175253,
+        "normalized_MAE": 0.041516831305294426
+      },
+      {
+        "split": "desenvolvimento",
+        "target": "revenue",
+        "model": "random_forest",
+        "n": 480,
+        "MAE": 186423.5795127085,
+        "RMSE": 282323.99195593596,
+        "normalized_MAE": 0.05169329745109152
+      },
+      {
+        "split": "desenvolvimento",
+        "target": "profit",
+        "model": "sazonal_ingenuo",
+        "n": 480,
+        "MAE": 101684.71835416669,
+        "RMSE": 135909.0899139628,
+        "normalized_MAE": 0.03410586855371893
+      },
+      {
+        "split": "desenvolvimento",
+        "target": "profit",
+        "model": "ultimo_valor",
+        "n": 480,
+        "MAE": 148221.71310416664,
+        "RMSE": 195056.52800282766,
+        "normalized_MAE": 0.05027334632929391
+      },
+      {
+        "split": "desenvolvimento",
+        "target": "profit",
+        "model": "ridge",
+        "n": 480,
+        "MAE": 88601.04818508595,
+        "RMSE": 117600.87082354161,
+        "normalized_MAE": 0.029523011660231753
+      },
+      {
+        "split": "desenvolvimento",
+        "target": "profit",
+        "model": "random_forest",
+        "n": 480,
+        "MAE": 95108.22262049273,
+        "RMSE": 125351.83937302764,
+        "normalized_MAE": 0.03241240306143315
+      },
+      {
+        "split": "holdout",
+        "target": "revenue",
+        "model": "sazonal_ingenuo",
+        "n": 220,
+        "MAE": 186882.64081818183,
+        "RMSE": 271039.063024503,
+        "normalized_MAE": 0.049625751879179975
+      },
+      {
+        "split": "holdout",
+        "target": "revenue",
+        "model": "ultimo_valor",
+        "n": 220,
+        "MAE": 351326.3629545454,
+        "RMSE": 562676.2902633646,
+        "normalized_MAE": 0.09642041490114249
+      },
+      {
+        "split": "holdout",
+        "target": "revenue",
+        "model": "ridge",
+        "n": 220,
+        "MAE": 137478.55969178904,
+        "RMSE": 183904.53213668166,
+        "normalized_MAE": 0.03992725687904293
+      },
+      {
+        "split": "holdout",
+        "target": "revenue",
+        "model": "random_forest",
+        "n": 220,
+        "MAE": 201151.20139070397,
+        "RMSE": 290986.2122689239,
+        "normalized_MAE": 0.05320872759133652
+      },
+      {
+        "split": "holdout",
+        "target": "profit",
+        "model": "sazonal_ingenuo",
+        "n": 220,
+        "MAE": 136998.79068181815,
+        "RMSE": 173646.16909347507,
+        "normalized_MAE": 0.04820534451729908
+      },
+      {
+        "split": "holdout",
+        "target": "profit",
+        "model": "ultimo_valor",
+        "n": 220,
+        "MAE": 174363.89140909098,
+        "RMSE": 233949.4880807624,
+        "normalized_MAE": 0.05490037395066357
+      },
+      {
+        "split": "holdout",
+        "target": "profit",
+        "model": "ridge",
+        "n": 220,
+        "MAE": 109310.69603372314,
+        "RMSE": 139994.64458422936,
+        "normalized_MAE": 0.03833431253349352
+      },
+      {
+        "split": "holdout",
+        "target": "profit",
+        "model": "random_forest",
+        "n": 220,
+        "MAE": 114471.68490449783,
+        "RMSE": 151492.58093233765,
+        "normalized_MAE": 0.039655585385026663
+      }
+    ]
+  },
+  "territorial": {
+    "rows": 9798,
+    "reconciled_months": 1420,
+    "values": 2840,
+    "UFs": 27,
+    "regions": 5
+  },
+  "database_sha256": "a5bbe99f74eaf05d5029d6b3b56d8ec479792be1a4780fbd76aad7e5b3bf591f",
+  "html_sha256": "e0de0a23a91ce61fd329dc5a80801400c84efb739d911cf9a94fc5dc3bf9b1ea"
+}

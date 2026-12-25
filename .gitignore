@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.env
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+*.tmp
+*.tmp.xlsx
+.DS_Store
+Thumbs.db

@@ -1,0 +1,136 @@
+{
+  "company_count": 20,
+  "negative_count": 10,
+  "positive_count": 10,
+  "checks": 240,
+  "dimensions_1280": {
+    "innerWidth": 1280,
+    "docWidth": 1280,
+    "bodyWidth": 1280,
+    "docHeight": 1301
+  },
+  "results": [
+    {
+      "company_id": "E001",
+      "net_profit": -410572.9300000002,
+      "expected_sign_color": "#f87171",
+      "checks": 12
+    },
+    {
+      "company_id": "E002",
+      "net_profit": 377267.4700000003,
+      "expected_sign_color": "#10b981",
+      "checks": 12
+    },
+    {
+      "company_id": "E003",
+      "net_profit": -608240.1400000002,
+      "expected_sign_color": "#f87171",
+      "checks": 12
+    },
+    {
+      "company_id": "E004",
+      "net_profit": 549721.0000000002,
+      "expected_sign_color": "#10b981",
+      "checks": 12
+    },
+    {
+      "company_id": "E005",
+      "net_profit": -909363.4599999997,
+      "expected_sign_color": "#f87171",
+      "checks": 12
+    },
+    {
+      "company_id": "E006",
+      "net_profit": 826010.879999999,
+      "expected_sign_color": "#10b981",
+      "checks": 12
+    },
+    {
+      "company_id": "E007",
+      "net_profit": -418822.56999999983,
+      "expected_sign_color": "#f87171",
+      "checks": 12
+    },
+    {
+      "company_id": "E008",
+      "net_profit": 458920.6500000002,
+      "expected_sign_color": "#10b981",
+      "checks": 12
+    },
+    {
+      "company_id": "E009",
+      "net_profit": -233693.01000000024,
+      "expected_sign_color": "#f87171",
+      "checks": 12
+    },
+    {
+      "company_id": "E010",
+      "net_profit": 647879.7699999996,
+      "expected_sign_color": "#10b981",
+      "checks": 12
+    },
+    {
+      "company_id": "E011",
+      "net_profit": -839400.7099999995,
+      "expected_sign_color": "#f87171",
+      "checks": 12
+    },
+    {
+      "company_id": "E012",
+      "net_profit": 910982.8200000001,
+      "expected_sign_color": "#10b981",
+      "checks": 12
+    },
+    {
+      "company_id": "E013",
+      "net_profit": -196905.3,
+      "expected_sign_color": "#f87171",
+      "checks": 12
+    },
+    {
+      "company_id": "E014",
+      "net_profit": 207455.22000000003,
+      "expected_sign_color": "#10b981",
+      "checks": 12
+    },
+    {
+      "company_id": "E015",
+      "net_profit": -321403.5000000001,
+      "expected_sign_color": "#f87171",
+      "checks": 12
+    },
+    {
+      "company_id": "E016",
+      "net_profit": 705679.5899999999,
+      "expected_sign_color": "#10b981",
+      "checks": 12
+    },
+    {
+      "company_id": "E017",
+      "net_profit": -615677.9599999997,
+      "expected_sign_color": "#f87171",
+      "checks": 12
+    },
+    {
+      "company_id": "E018",
+      "net_profit": 390207.8399999995,
+      "expected_sign_color": "#10b981",
+      "checks": 12
+    },
+    {
+      "company_id": "E019",
+      "net_profit": -236401.57000000007,
+      "expected_sign_color": "#f87171",
+      "checks": 12
+    },
+    {
+      "company_id": "E020",
+      "net_profit": 411145.4799999999,
+      "expected_sign_color": "#10b981",
+      "checks": 12
+    }
+  ],
+  "errors": [],
+  "html_sha256": "e0de0a23a91ce61fd329dc5a80801400c84efb739d911cf9a94fc5dc3bf9b1ea"
+}

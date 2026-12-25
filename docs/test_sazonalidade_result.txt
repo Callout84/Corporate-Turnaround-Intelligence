@@ -1,0 +1,14 @@
+✔ matriz por ano e mês preserva mês ausente e lucro zero (3.738028ms)
+✔ escala semântica e tooltip com contexto/comparação (0.689053ms)
+✔ margem é razão decimal e variações em pontos percentuais (0.669043ms)
+✔ receita escala sequencial e recorte não inventa comparação anterior (0.434676ms)
+✔ mistura de empresas, chaves duplicadas e valores inválidos não são ocultados (0.835149ms)
+✔ payload atual: 71 meses x 20 empresas, dezembro 2026 não observável (96.907924ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 111.665035

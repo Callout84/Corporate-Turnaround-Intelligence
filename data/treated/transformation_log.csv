@@ -1,0 +1,43 @@
+source_id,field,before,after,issue
+L00290,linha,duplicada,removida,duplicidade exata
+L00678,linha,duplicada,removida,duplicidade exata
+L00882,linha,duplicada,removida,duplicidade exata
+L00567,linha,duplicada,removida,duplicidade exata
+L01375,linha,duplicada,removida,duplicidade exata
+L01157,linha,duplicada,removida,duplicidade exata
+L01006,linha,duplicada,removida,duplicidade exata
+L00583,linha,duplicada,removida,duplicidade exata
+L00368,linha,duplicada,removida,duplicidade exata
+L00535,linha,duplicada,removida,duplicidade exata
+L00052,linha,duplicada,removida,duplicidade exata
+L00963,linha,duplicada,removida,duplicidade exata
+L00478,period,04/2025,2025-04,data padronizada
+L01060,period,06/2026,2026-06,data padronizada
+L01386,period,01/2024,2024-01,data padronizada
+L00628,period,12/2025,2025-12,data padronizada
+L00702,period,03/2026,2026-03,data padronizada
+L00725,period,03/2022,2022-03,data padronizada
+L00222,gross_revenue,"R$ 5526223,80",5526223.8,tipo padronizado
+L00309,gross_revenue,"R$ 5201634,36",5201634.36,tipo padronizado
+L00575,gross_revenue,"R$ 1177835,88",1177835.88,tipo padronizado
+L00084,gross_revenue,"R$ 4014891,58",4014891.58,tipo padronizado
+L00404,gross_revenue,"R$ 9344074,58",9344074.58,tipo padronizado
+L00832,gross_revenue,135251019.3,9016734.62,outlier reconciliado
+L00113,variable_cost,,1619666.85,ausente recuperado
+L01083,gross_revenue,,4294699.2,ausente recuperado
+L01208,gross_revenue,72503308.8,4833553.92,outlier reconciliado
+L00625,variable_cost,,254383.67,ausente recuperado
+L00393,inventory,,5440012.77,ausente recuperado
+L00378,company_id,SEM_CADASTRO,E006,chave recuperada
+L00580,company_id,SEM_CADASTRO,E009,chave recuperada
+L00402,default_rate,,0.023,ausente recuperado
+L01415,default_rate,,0.0113,ausente recuperado
+L01063,inventory,,1237827.84,ausente recuperado
+L00786,company_id,SEM_CADASTRO,E012,chave recuperada
+L01218,gross_revenue,,4252745.42,ausente recuperado
+L01027,customers,,6395.0,ausente recuperado
+L00773,gross_revenue,74441976.0,4962798.4,outlier reconciliado
+L00812,customers,,545.0,ausente recuperado
+L00533,gross_revenue,57341947.95,3822796.53,outlier reconciliado
+L01332,company_id,SEM_CADASTRO,E019,chave recuperada
+L01417,gross_revenue,57346888.95,3823125.93,outlier reconciliado

@@ -1,0 +1,21 @@
+company_id,company_name,sector,size
+E001,Vértice Lojas (fictícia),Varejo,Média
+E002,Aurora Varejo (fictícia),Varejo,Grande
+E003,Grão Nobre Mercados (fictícia),Supermercados,Média
+E004,Horizonte Cestas (fictícia),Supermercados,Grande
+E005,Ferrovia Moldes (fictícia),Indústria,Média
+E006,Nexo Componentes (fictícia),Indústria,Grande
+E007,Rota Prisma (fictícia),Logística,Média
+E008,Via Névoa (fictícia),Logística,Grande
+E009,Senda Digital (fictícia),Tecnologia,Média
+E010,Quasar Sistemas (fictícia),Tecnologia,Grande
+E011,Aresta Obras (fictícia),Construção civil,Média
+E012,Marco Cedro (fictícia),Construção civil,Grande
+E013,Tempero Lua (fictícia),Alimentação,Média
+E014,Mesa Âmbar (fictícia),Alimentação,Grande
+E015,Pulso Vendas (fictícia),Comércio eletrônico,Média
+E016,Vitrine Órion (fictícia),Comércio eletrônico,Grande
+E017,Raiz Boreal (fictícia),Agronegócio,Média
+E018,Campo Íris (fictícia),Agronegócio,Grande
+E019,Elixir Saúde (fictícia),Farmácias,Média
+E020,Flor Alquimia (fictícia),Farmácias,Grande

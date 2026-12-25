@@ -1,0 +1,10 @@
+stage,issue,count,action,detail
+limpeza,duplicidades exatas,12,remover cópia,Registro íntegro remanescente preservado
+limpeza,formato de data,6,padronizar,MM/YYYY convertido para YYYY-MM
+limpeza,formato monetário,5,padronizar,Texto monetário decimal convertido para número
+limpeza,valores ausentes,10,detectar,Sem imputação por zero
+limpeza,chaves órfãs,4,detectar,Comparação com cadastro mestre
+limpeza,outliers e inconsistências,5,detectar,Receita difere de unidades x preço em mais de 5%
+limpeza,recuperação de valores,19,reconciliar,Extrato de contingência sintético vinculado pelo source_id e campo
+validação,integridade final,1420,validar,"Chave composta, cobertura, nulos, tipos, balanço e receita reconciliados"
+metadados,períodos parciais,20,informar,Dados analíticos de 2026 até novembro (11 meses); dezembro não gerado

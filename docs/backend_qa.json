@@ -1,0 +1,793 @@
+{
+  "url": "http://127.0.0.1:8765/",
+  "html_sha256": "e0de0a23a91ce61fd329dc5a80801400c84efb739d911cf9a94fc5dc3bf9b1ea",
+  "desktop": "1920x1080",
+  "tablet": "768x1024",
+  "mobile": "390x844",
+  "checks": [
+    {
+      "name": "Carregamento e identificação de dados sintéticos",
+      "status": "PASS",
+      "detail": {
+        "title": "Corporate Turnaround Intelligence | Simulação educacional",
+        "traces": 4
+      }
+    },
+    {
+      "name": "Leitura executiva Full HD: nove indicadores/gráficos sem rolagem",
+      "status": "PASS",
+      "detail": {
+        "indicadores_e_gráficos_visíveis": 9,
+        "viewport": "1920x1080"
+      }
+    },
+    {
+      "name": "Responsividade desktop sem overflow horizontal",
+      "status": "PASS",
+      "detail": {
+        "innerWidth": 1920,
+        "docWidth": 1920,
+        "bodyWidth": 1920,
+        "docHeight": 1204
+      }
+    },
+    {
+      "name": "Identidade visual: paleta definitiva",
+      "status": "PASS",
+      "detail": {
+        "--bg": "#0b1120",
+        "--panel": "#151f30",
+        "--border": "#26374b",
+        "--blue": "#38bdf8",
+        "--green": "#10b981",
+        "--red": "#f87171",
+        "--yellow": "#fbbf24",
+        "--purple": "#a78bfa"
+      }
+    },
+    {
+      "name": "Menu lateral desktop: recolher, expandir e teclado",
+      "status": "PASS",
+      "detail": {
+        "estado_antes": "expanded",
+        "estado_depois": "collapsed",
+        "larguras_px": [
+          222,
+          70
+        ]
+      }
+    },
+    {
+      "name": "Filtro de empresa atualiza gráfico",
+      "status": "PASS",
+      "detail": {
+        "antes": "E001",
+        "depois": "E002",
+        "pontos": 11
+      }
+    },
+    {
+      "name": "Filtro de setor e associação de empresas",
+      "status": "PASS",
+      "detail": {
+        "antes": "all",
+        "depois": "Agronegócio",
+        "empresa": "E017"
+      }
+    },
+    {
+      "name": "Filtro de período atualiza série",
+      "status": "PASS",
+      "detail": {
+        "inicio_antigo": "2026-01",
+        "inicio_novo": "2021-01",
+        "pontos": 71
+      }
+    },
+    {
+      "name": "Restaurar filtros",
+      "status": "PASS",
+      "detail": {
+        "#sector-filter": "all",
+        "#company-filter": "E001",
+        "#start-filter": "2026-01",
+        "#end-filter": "2026-11"
+      }
+    },
+    {
+      "name": "Correspondência das séries com payload analítico",
+      "status": "PASS",
+      "detail": {
+        "empresa": "E001",
+        "periodos": 11,
+        "pontos_conferidos": 44
+      }
+    },
+    {
+      "name": "Indicadores executivos, sparklines e waterfall: fórmulas e cores a partir do SQLite",
+      "status": "PASS",
+      "detail": {
+        "empresa": "E001",
+        "base": "2026-11",
+        "indicadores": {
+          "revenue": 2191147.4699999997,
+          "expenses": 2601720.4,
+          "profit": -410572.9300000002,
+          "margin": -0.1873780453489971
+        },
+        "waterfall": {
+          "y": [
+            2191147.4699999997,
+            -1440694.47,
+            -1021873.24,
+            -39965.62,
+            -99187.07,
+            -0.0,
+            -410572.9300000002
+          ],
+          "colors": {
+            "increase": "#38BDF8",
+            "decrease": "#F87171",
+            "total": "#F87171"
+          }
+        },
+        "sparklines": 4,
+        "cost_values_checked": 6
+      }
+    },
+    {
+      "name": "Mapa territorial: UFs, valores SQLite e filtros sincronizados",
+      "status": "PASS",
+      "detail": {
+        "executivo": {
+          "empresa": "E001",
+          "inicio": "2026-01",
+          "fim": "2026-11",
+          "UFs": 8,
+          "UFs_mapa": 27,
+          "total": 22170518.919999998
+        },
+        "empresa_alternativa": {
+          "empresa": "E002",
+          "inicio": "2026-01",
+          "fim": "2026-11",
+          "UFs": 8,
+          "UFs_mapa": 27,
+          "total": 46693964.5
+        },
+        "período_alternativo": {
+          "empresa": "E002",
+          "inicio": "2026-01",
+          "fim": "2026-09",
+          "UFs": 8,
+          "UFs_mapa": 27,
+          "total": 37535141.949999996
+        },
+        "aba_territorial": {
+          "empresa": "E002",
+          "inicio": "2026-01",
+          "fim": "2026-09",
+          "UFs": 8,
+          "UFs_mapa": 27,
+          "total": 37535141.949999996
+        },
+        "tabela": true,
+        "legenda_grupo": 7,
+        "map_png_bytes": 99748
+      }
+    },
+    {
+      "name": "Simulador rápido e avançado sincronizados no período histórico selecionado",
+      "status": "PASS",
+      "detail": {
+        "empresa": "E001",
+        "base": "2025-10",
+        "resultado_moderado": -49540.463341474286,
+        "apos_receita": 154086.28933307962,
+        "apos_admin": 193522.7781010796,
+        "resultado_python": 193522.7781010796,
+        "resultado_avancado": 193522.7781010796
+      }
+    },
+    {
+      "name": "Tooltip do Plotly",
+      "status": "PASS",
+      "detail": "Receita líquidaVértice Lojas (fictícia)Período: 01/2026Valor: R$ 2.201.048,95Unidade: reais (BRL)Δ vs. mês anterior: -R$ 76.171,42Dados sintéticos — simulação educacional"
+    },
+    {
+      "name": "Legenda clicável alterna série",
+      "status": "PASS",
+      "detail": {
+        "before": null,
+        "after": "legendonly",
+        "restored": true
+      }
+    },
+    {
+      "name": "Zoom por arraste e redefinição dos eixos",
+      "status": "PASS",
+      "detail": {
+        "antes": [
+          "2025-12-13 15:59:35.3636",
+          "2026-11-19 08:00:24.6364"
+        ],
+        "zoom": [
+          "2026-02-19 18:24:56.6638",
+          "2026-08-26 00:06:09.5466"
+        ],
+        "restaurado": [
+          "2025-12-13 15:59:35.3636",
+          "2026-11-19 08:00:24.6364"
+        ]
+      }
+    },
+    {
+      "name": "Exportação PNG pelo Plotly",
+      "status": "PASS",
+      "detail": {
+        "file": "cti-chart-main.png",
+        "bytes": 83359
+      }
+    },
+    {
+      "name": "Exportação CSV do recorte",
+      "status": "PASS",
+      "detail": {
+        "file": "cti-E001-2026-01-2026-11.csv",
+        "rows": 11,
+        "cols": 89,
+        "header": [
+          "company_id",
+          "period",
+          "gross_revenue",
+          "returns",
+          "sales_tax",
+          "variable_cost",
+          "logistic_cost",
+          "inventory_loss"
+        ]
+      }
+    },
+    {
+      "name": "Módulo: executive",
+      "status": "PASS",
+      "detail": {
+        "tab": "executive",
+        "visible_plots": 4,
+        "plot_checks": [
+          {
+            "id": "chart-main",
+            "traces": 4,
+            "hasModebar": true,
+            "hoverable": true
+          },
+          {
+            "id": "chart-waterfall",
+            "traces": 1,
+            "hasModebar": true,
+            "hoverable": true
+          },
+          {
+            "id": "chart-cost-pressure",
+            "traces": 1,
+            "hasModebar": true,
+            "hoverable": true
+          },
+          {
+            "id": "chart-territorial",
+            "traces": 32,
+            "hasModebar": true,
+            "hoverable": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "Módulo: companies",
+      "status": "PASS",
+      "detail": {
+        "tab": "companies",
+        "visible_plots": 2,
+        "plot_checks": [
+          {
+            "id": "chart-compare",
+            "traces": 1,
+            "hasModebar": true,
+            "hoverable": true
+          },
+          {
+            "id": "chart-margin",
+            "traces": 1,
+            "hasModebar": true,
+            "hoverable": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "Módulo: sector",
+      "status": "PASS",
+      "detail": {
+        "tab": "sector",
+        "visible_plots": 2,
+        "plot_checks": [
+          {
+            "id": "chart-compare",
+            "traces": 1,
+            "hasModebar": true,
+            "hoverable": true
+          },
+          {
+            "id": "chart-margin",
+            "traces": 1,
+            "hasModebar": true,
+            "hoverable": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "Módulo: finance",
+      "status": "PASS",
+      "detail": {
+        "tab": "finance",
+        "visible_plots": 2,
+        "plot_checks": [
+          {
+            "id": "chart-margins",
+            "traces": 4,
+            "hasModebar": true,
+            "hoverable": true
+          },
+          {
+            "id": "chart-capital",
+            "traces": 3,
+            "hasModebar": true,
+            "hoverable": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "Módulo: revenues",
+      "status": "PASS",
+      "detail": {
+        "tab": "revenues",
+        "visible_plots": 3,
+        "plot_checks": [
+          {
+            "id": "chart-revenues",
+            "traces": 4,
+            "hasModebar": true,
+            "hoverable": true
+          },
+          {
+            "id": "chart-waterfall",
+            "traces": 1,
+            "hasModebar": true,
+            "hoverable": true
+          },
+          {
+            "id": "chart-heatmap",
+            "traces": 1,
+            "hasModebar": true,
+            "hoverable": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "Módulo: costs",
+      "status": "PASS",
+      "detail": {
+        "tab": "costs",
+        "visible_plots": 2,
+        "plot_checks": [
+          {
+            "id": "chart-costs",
+            "traces": 6,
+            "hasModebar": true,
+            "hoverable": true
+          },
+          {
+            "id": "chart-costsplit",
+            "traces": 1,
+            "hasModebar": true,
+            "hoverable": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "Módulo: cash",
+      "status": "PASS",
+      "detail": {
+        "tab": "cash",
+        "visible_plots": 2,
+        "plot_checks": [
+          {
+            "id": "chart-debt",
+            "traces": 4,
+            "hasModebar": true,
+            "hoverable": true
+          },
+          {
+            "id": "chart-cash",
+            "traces": 2,
+            "hasModebar": true,
+            "hoverable": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "Módulo: attention",
+      "status": "PASS",
+      "detail": {
+        "tab": "attention",
+        "visible_plots": 2,
+        "plot_checks": [
+          {
+            "id": "chart-attention",
+            "traces": 2,
+            "hasModebar": true,
+            "hoverable": true
+          },
+          {
+            "id": "chart-anomaly",
+            "traces": 1,
+            "hasModebar": true,
+            "hoverable": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "Módulo: diagnosis",
+      "status": "PASS",
+      "detail": {
+        "tab": "diagnosis",
+        "visible_plots": 2,
+        "plot_checks": [
+          {
+            "id": "chart-waterfall",
+            "traces": 1,
+            "hasModebar": true,
+            "hoverable": true
+          },
+          {
+            "id": "chart-driver",
+            "traces": 1,
+            "hasModebar": true,
+            "hoverable": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "Módulo: territorial",
+      "status": "PASS",
+      "detail": {
+        "tab": "territorial",
+        "visible_plots": 2,
+        "plot_checks": [
+          {
+            "id": "chart-territorial",
+            "traces": 32,
+            "hasModebar": true,
+            "hoverable": true
+          },
+          {
+            "id": "chart-territorial-region",
+            "traces": 1,
+            "hasModebar": true,
+            "hoverable": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "Módulo: simulator",
+      "status": "PASS",
+      "detail": {
+        "tab": "simulator",
+        "visible_plots": 1,
+        "plot_checks": [
+          {
+            "id": "chart-sim",
+            "traces": 1,
+            "hasModebar": true,
+            "hoverable": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "Módulo: forecast",
+      "status": "PASS",
+      "detail": {
+        "tab": "forecast",
+        "visible_plots": 2,
+        "plot_checks": [
+          {
+            "id": "chart-forecast-revenue",
+            "traces": 4,
+            "hasModebar": true,
+            "hoverable": true
+          },
+          {
+            "id": "chart-forecast-profit",
+            "traces": 4,
+            "hasModebar": true,
+            "hoverable": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "Módulo: quality",
+      "status": "PASS",
+      "detail": {
+        "tab": "quality",
+        "visible_plots": 0,
+        "plot_checks": []
+      }
+    },
+    {
+      "name": "Legendas funcionais: 10 verificações em gráficos de série única",
+      "status": "PASS",
+      "detail": [
+        {
+          "module": "executive",
+          "chart": "chart-waterfall",
+          "hide": "legendonly",
+          "restored": true
+        },
+        {
+          "module": "companies",
+          "chart": "chart-compare",
+          "hide": "legendonly",
+          "restored": true
+        },
+        {
+          "module": "companies",
+          "chart": "chart-margin",
+          "hide": "legendonly",
+          "restored": true
+        },
+        {
+          "module": "sector",
+          "chart": "chart-compare",
+          "hide": "legendonly",
+          "restored": true
+        },
+        {
+          "module": "revenues",
+          "chart": "chart-heatmap",
+          "hide": "legendonly",
+          "restored": true
+        },
+        {
+          "module": "diagnosis",
+          "chart": "chart-driver",
+          "hide": "legendonly",
+          "restored": true
+        },
+        {
+          "module": "simulator",
+          "chart": "chart-sim",
+          "hide": "legendonly",
+          "restored": true
+        },
+        {
+          "module": "attention",
+          "chart": "chart-anomaly",
+          "hide": "legendonly",
+          "restored": true
+        },
+        {
+          "module": "territorial",
+          "chart": "chart-territorial-region",
+          "hide": "legendonly",
+          "restored": true
+        },
+        {
+          "module": "costs",
+          "chart": "chart-costsplit",
+          "hide": [
+            "Custo de produção"
+          ],
+          "restored": []
+        }
+      ]
+    },
+    {
+      "name": "Ranking de empresas/setores: quatro ordenações verificadas",
+      "status": "PASS",
+      "detail": [
+        {
+          "module": "companies",
+          "order": "profit_asc",
+          "top": "Aresta Obras (fictícia)"
+        },
+        {
+          "module": "companies",
+          "order": "profit_desc",
+          "top": "Campo Íris (fictícia)"
+        },
+        {
+          "module": "companies",
+          "order": "revenue_desc",
+          "top": "Marco Cedro (fictícia)"
+        },
+        {
+          "module": "companies",
+          "order": "margin_desc",
+          "top": "Quasar Sistemas (fictícia)"
+        },
+        {
+          "module": "sector",
+          "order": "profit_asc",
+          "top": "Varejo"
+        },
+        {
+          "module": "sector",
+          "order": "profit_desc",
+          "top": "Agronegócio"
+        },
+        {
+          "module": "sector",
+          "order": "revenue_desc",
+          "top": "Construção civil"
+        },
+        {
+          "module": "sector",
+          "order": "margin_desc",
+          "top": "Tecnologia"
+        }
+      ]
+    },
+    {
+      "name": "Heatmap mensal: 2021–2026, três métricas, dez/2026 nulo",
+      "status": "PASS",
+      "detail": {
+        "empresa": "E001",
+        "metricas": 3,
+        "celulas_conferidas": 213,
+        "dez_2026_nulos": 3
+      }
+    },
+    {
+      "name": "Importação local: aceita recorte correto, rejeita divergência, preserva dados",
+      "status": "PASS",
+      "detail": {
+        "valido": "CSV validado: 1 registros, recorte parcial, 4 campos verificados. A base não foi alterada.",
+        "invalido": "CSV rejeitado: Valor divergente de net_revenue na linha 2. A base não foi alterada.",
+        "duplicado": "CSV rejeitado: Empresa/período duplicado na linha 3. A base não foi alterada.",
+        "base_intacta": true
+      }
+    },
+    {
+      "name": "Simulador responde ao controle",
+      "status": "PASS",
+      "detail": {
+        "input": 4.0,
+        "novo": 30.0,
+        "antes": "−R$ 202,81 mil",
+        "depois": "R$ 23,5 mil"
+      }
+    },
+    {
+      "name": "Paridade Python e JS dos três cenários na interface",
+      "status": "PASS",
+      "detail": {
+        "company": "E001",
+        "base": "2026-11",
+        "cenarios": [
+          {
+            "scenario": "conservador",
+            "profit": -327263.73,
+            "delta": 83309.2
+          },
+          {
+            "scenario": "moderado",
+            "profit": -202806.69,
+            "delta": 207766.24
+          },
+          {
+            "scenario": "otimista",
+            "profit": -30792.19,
+            "delta": 379780.74
+          }
+        ]
+      }
+    },
+    {
+      "name": "Paridade dos 60 cenários: motor JS x CSV",
+      "status": "PASS",
+      "detail": {
+        "cenarios": 60,
+        "comparacoes": 900,
+        "erro_monetario_maximo": 0,
+        "erro_margem_maximo": 4.948819132266635e-13
+      }
+    },
+    {
+      "name": "Cenários JSON: exportar, restaurar, importar e rejeitar arquivos incompatíveis",
+      "status": "PASS",
+      "detail": {
+        "empresa": "E001",
+        "base": "2026-11",
+        "parametros": 13,
+        "arquivo": "cti-cenario-E001-moderado.json",
+        "validacao": "13 parâmetros importados. Simulação atualizada; histórico inalterado.",
+        "rejeicoes": {
+          "JSON malformado": "Cenário não importado: JSON inválido. Selecione um arquivo de cenário exportado pelo CTI. Histórico inalterado.",
+          "Outra empresa": "Cenário não importado: Este cenário pertence a outra empresa. Selecione a mesma empresa do arquivo antes de importá-lo. Histórico inalterado.",
+          "Outra base": "Cenário não importado: Período-base diferente da seleção atual. O histórico não será alterado. Histórico inalterado.",
+          "Fora do limite": "Cenário não importado: Valor fora dos limites do simulador: Demanda / volume. Histórico inalterado.",
+          "Campo histórico extra": "Cenário não importado: Arquivo incompatível. Use o formato de cenário educacional CTI v1.1. Histórico inalterado."
+        },
+        "historico_intacto": true
+      }
+    },
+    {
+      "name": "Séries de projeção de 2027 correspondem ao payload",
+      "status": "PASS",
+      "detail": {
+        "empresa": "E001",
+        "meses": 12,
+        "pontos": 24
+      }
+    },
+    {
+      "name": "Navegação por teclado",
+      "status": "PASS",
+      "detail": "Aba executiva ativada por teclado"
+    },
+    {
+      "name": "Backend SQLite: modo navegador, API mensal e CSV",
+      "status": "PASS",
+      "detail": {
+        "empresa": "E001",
+        "linhas_SQLite": 2,
+        "api_csv_linhas": 3,
+        "health": {
+          "status": "ok",
+          "mode": "sqlite",
+          "companies": 20
+        }
+      }
+    },
+    {
+      "name": "Tablet: layout, filtro, drawer e simulador",
+      "status": "PASS",
+      "detail": {
+        "innerWidth": 768,
+        "docWidth": 768,
+        "bodyWidth": 768,
+        "docHeight": 1770,
+        "drawer": "teclado + Escape + toque + seleção",
+        "foco_retorna": true
+      }
+    },
+    {
+      "name": "Mobile: layout, filtro, drawer e simulador",
+      "status": "PASS",
+      "detail": {
+        "innerWidth": 390,
+        "docWidth": 390,
+        "bodyWidth": 390,
+        "docHeight": 2852,
+        "drawer": "teclado + Escape + toque + seleção",
+        "foco_retorna": true
+      }
+    },
+    {
+      "name": "Console e erros de JavaScript",
+      "status": "PASS",
+      "detail": []
+    }
+  ],
+  "errors": []
+}

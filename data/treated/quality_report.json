@@ -1,0 +1,80 @@
+{
+  "natureza": "dados sintéticos — simulação educacional",
+  "seed": 42,
+  "empresas": 20,
+  "setores": 10,
+  "periodo_inicio": "2021-01",
+  "periodo_fim": "2026-11",
+  "2026": "parcial (jan–nov); dezembro não simulado",
+  "linhas_raw": 1432,
+  "linhas_tratadas": 1420,
+  "nulos_remanescentes": 0,
+  "duplicidades_remanescentes": 0,
+  "transformacoes": 42,
+  "limite": "extrato auxiliar recupera células corrompidas de propósito; não há fonte de mercado real",
+  "validacoes": [
+    {
+      "stage": "limpeza",
+      "issue": "duplicidades exatas",
+      "count": 12,
+      "action": "remover cópia",
+      "detail": "Registro íntegro remanescente preservado"
+    },
+    {
+      "stage": "limpeza",
+      "issue": "formato de data",
+      "count": 6,
+      "action": "padronizar",
+      "detail": "MM/YYYY convertido para YYYY-MM"
+    },
+    {
+      "stage": "limpeza",
+      "issue": "formato monetário",
+      "count": 5,
+      "action": "padronizar",
+      "detail": "Texto monetário decimal convertido para número"
+    },
+    {
+      "stage": "limpeza",
+      "issue": "valores ausentes",
+      "count": 10,
+      "action": "detectar",
+      "detail": "Sem imputação por zero"
+    },
+    {
+      "stage": "limpeza",
+      "issue": "chaves órfãs",
+      "count": 4,
+      "action": "detectar",
+      "detail": "Comparação com cadastro mestre"
+    },
+    {
+      "stage": "limpeza",
+      "issue": "outliers e inconsistências",
+      "count": 5,
+      "action": "detectar",
+      "detail": "Receita difere de unidades x preço em mais de 5%"
+    },
+    {
+      "stage": "limpeza",
+      "issue": "recuperação de valores",
+      "count": 19,
+      "action": "reconciliar",
+      "detail": "Extrato de contingência sintético vinculado pelo source_id e campo"
+    },
+    {
+      "stage": "validação",
+      "issue": "integridade final",
+      "count": 1420,
+      "action": "validar",
+      "detail": "Chave composta, cobertura, nulos, tipos, balanço e receita reconciliados"
+    },
+    {
+      "stage": "metadados",
+      "issue": "períodos parciais",
+      "count": 20,
+      "action": "informar",
+      "detail": "Dados analíticos de 2026 até novembro (11 meses); dezembro não gerado"
+    }
+  ]
+}

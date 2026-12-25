@@ -1,0 +1,3 @@
+target,model,q10_scaled_residual,q90_scaled_residual,calibration_cutoff
+revenue,ridge,-0.09607165861688631,0.057835747194738156,2024-11
+profit,ridge,-0.08825324649839365,0.023462030859085374,2024-11

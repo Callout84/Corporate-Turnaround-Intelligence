@@ -1,0 +1,16 @@
+{
+  "signature": {
+    "seed": 42,
+    "model_sha256": "6a9b698da3af4b37b1ec0070bd3afd2f26721ce99e2ddf5dc85da0445bac9ca6",
+    "metrics_sha256": "8a866ae93647d9c34caa639616ead5c3d7915273c0328ddc39984a651e567c7f"
+  },
+  "files": {
+    "forecasts.csv": "3d35c31e7b8344b058ba1492b341b666abc34f32cc8c96799cd56d6f7d1ce447",
+    "model_validation.csv": "2598853694013aed87b93da7accbb073567afb2b7423485d3e46bd80211be4c6",
+    "model_diagnostics.csv": "c6314a11523bfc66ae8e39d48903f6ae800a83b984a078cc3dc775be2780d0ea",
+    "model_backtest_detail.csv": "9588ee00de5baee35bdedfd0634e18aa2d1d5e078d60ee9fb17cdcb374e88b46",
+    "model_band_calibration.csv": "edb32e7f6248e586ae9fd51724ea7e817b44b5446b3a9492c4313ddf0cc0101a",
+    "monte_carlo_2027.csv": "ce80a2a7390189e5dec6c17adc786c0a620c20e04d034d225822f49a01dccff1",
+    "model_explainability.csv": "200d1b8d812a95e75ebfd222e25ab957198af81acd5207cfaca12bee1005a709"
+  }
+}

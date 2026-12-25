@@ -1,0 +1,20 @@
+source_id,field,original_value,issue
+L01218,gross_revenue,4252745.42,valor ausente
+L00625,variable_cost,254383.67,valor ausente
+L00393,inventory,5440012.77,valor ausente
+L01027,customers,6395,valor ausente
+L01415,default_rate,0.0113,valor ausente
+L01083,gross_revenue,4294699.2,valor ausente
+L00113,variable_cost,1619666.85,valor ausente
+L01063,inventory,1237827.84,valor ausente
+L00812,customers,545,valor ausente
+L00402,default_rate,0.023,valor ausente
+L00378,company_id,E006,chave órfã
+L01332,company_id,E019,chave órfã
+L00786,company_id,E012,chave órfã
+L00580,company_id,E009,chave órfã
+L01208,gross_revenue,4833553.92,outlier injetado
+L00773,gross_revenue,4962798.4,outlier injetado
+L00832,gross_revenue,9016734.62,outlier injetado
+L01417,gross_revenue,3823125.93,outlier injetado
+L00533,gross_revenue,3822796.53,outlier injetado

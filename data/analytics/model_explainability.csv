@@ -1,0 +1,241 @@
+company_id,target,model,cutoff,feature,value,unit,interpretation
+E001,revenue,ridge,2026-11,time_years,-22087.587256883355,BRL/ano,Coeficiente aditivo; manter demais funções constantes.
+E001,revenue,ridge,2026-11,sin_annual,-119175.26517794732,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E001,revenue,ridge,2026-11,cos_annual,231765.0468922129,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E001,revenue,ridge,2026-11,sin_semiannual,-15236.52614107864,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E001,revenue,ridge,2026-11,cos_semiannual,22332.453368199534,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E001,revenue,ridge,2026-11,intercept,2220842.0417005755,BRL,"Intercepto matemático, não receita inicial observada."
+E001,profit,ridge,2026-11,time_years,-106610.03045048355,BRL/ano,Coeficiente aditivo; manter demais funções constantes.
+E001,profit,ridge,2026-11,sin_annual,-48441.86505047773,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E001,profit,ridge,2026-11,cos_annual,83629.63161739995,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E001,profit,ridge,2026-11,sin_semiannual,-8261.472939758676,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E001,profit,ridge,2026-11,cos_semiannual,17674.008703154454,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E001,profit,ridge,2026-11,intercept,215645.48676421744,BRL,"Intercepto matemático, não receita inicial observada."
+E002,revenue,ridge,2026-11,time_years,191565.72096702724,BRL/ano,Coeficiente aditivo; manter demais funções constantes.
+E002,revenue,ridge,2026-11,sin_annual,-154025.23152730917,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E002,revenue,ridge,2026-11,cos_annual,306546.70946465747,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E002,revenue,ridge,2026-11,sin_semiannual,28097.15513374121,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E002,revenue,ridge,2026-11,cos_semiannual,6810.177089106841,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E002,revenue,ridge,2026-11,intercept,3195275.8222785355,BRL,"Intercepto matemático, não receita inicial observada."
+E002,profit,ridge,2026-11,time_years,23963.374506486223,BRL/ano,Coeficiente aditivo; manter demais funções constantes.
+E002,profit,ridge,2026-11,sin_annual,-43782.79712034119,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E002,profit,ridge,2026-11,cos_annual,110735.91215588141,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E002,profit,ridge,2026-11,sin_semiannual,8102.93613892054,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E002,profit,ridge,2026-11,cos_semiannual,-615.1185926410772,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E002,profit,ridge,2026-11,intercept,148848.45764848375,BRL,"Intercepto matemático, não receita inicial observada."
+E003,revenue,ridge,2026-11,time_years,-41655.35109546961,BRL/ano,Coeficiente aditivo; manter demais funções constantes.
+E003,revenue,ridge,2026-11,sin_annual,-92342.39919263136,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E003,revenue,ridge,2026-11,cos_annual,207876.0287726266,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E003,revenue,ridge,2026-11,sin_semiannual,-67548.9063712704,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E003,revenue,ridge,2026-11,cos_semiannual,43493.68518902821,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E003,revenue,ridge,2026-11,intercept,3399708.691674385,BRL,"Intercepto matemático, não receita inicial observada."
+E003,profit,ridge,2026-11,time_years,-134689.84368817034,BRL/ano,Coeficiente aditivo; manter demais funções constantes.
+E003,profit,ridge,2026-11,sin_annual,-25757.703866868862,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E003,profit,ridge,2026-11,cos_annual,55428.16874554256,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E003,profit,ridge,2026-11,sin_semiannual,-30753.16383601962,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E003,profit,ridge,2026-11,cos_semiannual,31631.454285390813,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E003,profit,ridge,2026-11,intercept,319083.70759881276,BRL,"Intercepto matemático, não receita inicial observada."
+E004,revenue,ridge,2026-11,time_years,258793.60639118185,BRL/ano,Coeficiente aditivo; manter demais funções constantes.
+E004,revenue,ridge,2026-11,sin_annual,-166463.50904133957,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E004,revenue,ridge,2026-11,cos_annual,342334.79429469525,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E004,revenue,ridge,2026-11,sin_semiannual,10095.558735259725,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E004,revenue,ridge,2026-11,cos_semiannual,-4008.779693391653,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E004,revenue,ridge,2026-11,intercept,4824695.930506505,BRL,"Intercepto matemático, não receita inicial observada."
+E004,profit,ridge,2026-11,time_years,32061.760727312565,BRL/ano,Coeficiente aditivo; manter demais funções constantes.
+E004,profit,ridge,2026-11,sin_annual,-40259.263600331076,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E004,profit,ridge,2026-11,cos_annual,71706.42751635994,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E004,profit,ridge,2026-11,sin_semiannual,-7753.883578022821,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E004,profit,ridge,2026-11,cos_semiannual,9747.29830466186,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E004,profit,ridge,2026-11,intercept,272709.2733099324,BRL,"Intercepto matemático, não receita inicial observada."
+E005,revenue,ridge,2026-11,time_years,-66442.92464172213,BRL/ano,Coeficiente aditivo; manter demais funções constantes.
+E005,revenue,ridge,2026-11,sin_annual,-152976.89862515038,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E005,revenue,ridge,2026-11,cos_annual,219489.85553825696,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E005,revenue,ridge,2026-11,sin_semiannual,40908.81747435195,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E005,revenue,ridge,2026-11,cos_semiannual,34943.11568847356,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E005,revenue,ridge,2026-11,intercept,4353991.28526729,BRL,"Intercepto matemático, não receita inicial observada."
+E005,profit,ridge,2026-11,time_years,-218508.69475520408,BRL/ano,Coeficiente aditivo; manter demais funções constantes.
+E005,profit,ridge,2026-11,sin_annual,-38249.38617152647,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E005,profit,ridge,2026-11,cos_annual,84262.08287136075,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E005,profit,ridge,2026-11,sin_semiannual,14467.560949051485,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E005,profit,ridge,2026-11,cos_semiannual,10941.126840544397,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E005,profit,ridge,2026-11,intercept,564652.3715177358,BRL,"Intercepto matemático, não receita inicial observada."
+E006,revenue,ridge,2026-11,time_years,348600.31624335685,BRL/ano,Coeficiente aditivo; manter demais funções constantes.
+E006,revenue,ridge,2026-11,sin_annual,-156430.47859371852,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E006,revenue,ridge,2026-11,cos_annual,410439.24979591847,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E006,revenue,ridge,2026-11,sin_semiannual,-41154.81598663008,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E006,revenue,ridge,2026-11,cos_semiannual,-2506.1906080644653,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E006,revenue,ridge,2026-11,intercept,6205670.59237226,BRL,"Intercepto matemático, não receita inicial observada."
+E006,profit,ridge,2026-11,time_years,49391.65893736897,BRL/ano,Coeficiente aditivo; manter demais funções constantes.
+E006,profit,ridge,2026-11,sin_annual,-50414.039254196716,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E006,profit,ridge,2026-11,cos_annual,151862.61706625964,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E006,profit,ridge,2026-11,sin_semiannual,-39079.81399666595,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E006,profit,ridge,2026-11,cos_semiannual,7610.62128665118,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E006,profit,ridge,2026-11,intercept,460228.6949946169,BRL,"Intercepto matemático, não receita inicial observada."
+E007,revenue,ridge,2026-11,time_years,-21076.875541349655,BRL/ano,Coeficiente aditivo; manter demais funções constantes.
+E007,revenue,ridge,2026-11,sin_annual,-74034.64681615953,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E007,revenue,ridge,2026-11,cos_annual,83848.47196080773,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E007,revenue,ridge,2026-11,sin_semiannual,14434.019512818268,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E007,revenue,ridge,2026-11,cos_semiannual,-17752.652731216655,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E007,revenue,ridge,2026-11,intercept,1777692.6867550241,BRL,"Intercepto matemático, não receita inicial observada."
+E007,profit,ridge,2026-11,time_years,-92249.03979512067,BRL/ano,Coeficiente aditivo; manter demais funções constantes.
+E007,profit,ridge,2026-11,sin_annual,-33640.701179417025,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E007,profit,ridge,2026-11,cos_annual,25953.546870561866,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E007,profit,ridge,2026-11,sin_semiannual,6283.378949309509,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E007,profit,ridge,2026-11,cos_semiannual,-9023.739856633201,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E007,profit,ridge,2026-11,intercept,181908.4641317015,BRL,"Intercepto matemático, não receita inicial observada."
+E008,revenue,ridge,2026-11,time_years,149779.30836344825,BRL/ano,Coeficiente aditivo; manter demais funções constantes.
+E008,revenue,ridge,2026-11,sin_annual,-124798.71970043604,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E008,revenue,ridge,2026-11,cos_annual,212685.2155571362,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E008,revenue,ridge,2026-11,sin_semiannual,9697.161554369954,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E008,revenue,ridge,2026-11,cos_semiannual,-253.99096174950364,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E008,revenue,ridge,2026-11,intercept,2747654.5054300916,BRL,"Intercepto matemático, não receita inicial observada."
+E008,profit,ridge,2026-11,time_years,24544.53800400844,BRL/ano,Coeficiente aditivo; manter demais funções constantes.
+E008,profit,ridge,2026-11,sin_annual,-57323.66544747046,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E008,profit,ridge,2026-11,cos_annual,63815.694437110986,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E008,profit,ridge,2026-11,sin_semiannual,3881.2085391290257,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E008,profit,ridge,2026-11,cos_semiannual,66.85960471095395,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E008,profit,ridge,2026-11,intercept,136353.94570253178,BRL,"Intercepto matemático, não receita inicial observada."
+E009,revenue,ridge,2026-11,time_years,-16409.615133451724,BRL/ano,Coeficiente aditivo; manter demais funções constantes.
+E009,revenue,ridge,2026-11,sin_annual,-31768.852843118828,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E009,revenue,ridge,2026-11,cos_annual,69834.8468584379,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E009,revenue,ridge,2026-11,sin_semiannual,-68.28598195066255,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E009,revenue,ridge,2026-11,cos_semiannual,-28.947668296504144,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E009,revenue,ridge,2026-11,intercept,1243927.5705913187,BRL,"Intercepto matemático, não receita inicial observada."
+E009,profit,ridge,2026-11,time_years,-75052.1562884461,BRL/ano,Coeficiente aditivo; manter demais funções constantes.
+E009,profit,ridge,2026-11,sin_annual,-22780.84830139469,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E009,profit,ridge,2026-11,cos_annual,46184.38610449233,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E009,profit,ridge,2026-11,sin_semiannual,-2563.2027612982947,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E009,profit,ridge,2026-11,cos_semiannual,-809.2568475961186,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E009,profit,ridge,2026-11,intercept,245705.98864962853,BRL,"Intercepto matemático, não receita inicial observada."
+E010,revenue,ridge,2026-11,time_years,111726.49320272832,BRL/ano,Coeficiente aditivo; manter demais funções constantes.
+E010,revenue,ridge,2026-11,sin_annual,-104374.25775985555,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E010,revenue,ridge,2026-11,cos_annual,99132.46601789103,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E010,revenue,ridge,2026-11,sin_semiannual,-3777.354078194549,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E010,revenue,ridge,2026-11,cos_semiannual,-6030.91897409744,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E010,revenue,ridge,2026-11,intercept,2020732.8748426763,BRL,"Intercepto matemático, não receita inicial observada."
+E010,profit,ridge,2026-11,time_years,29613.894872662546,BRL/ano,Coeficiente aditivo; manter demais funções constantes.
+E010,profit,ridge,2026-11,sin_annual,-63153.38633516431,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E010,profit,ridge,2026-11,cos_annual,61926.31708162613,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E010,profit,ridge,2026-11,sin_semiannual,-3627.135877951719,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E010,profit,ridge,2026-11,cos_semiannual,-4376.9882121234,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E010,profit,ridge,2026-11,intercept,259595.63255516108,BRL,"Intercepto matemático, não receita inicial observada."
+E011,revenue,ridge,2026-11,time_years,-49897.83123327932,BRL/ano,Coeficiente aditivo; manter demais funções constantes.
+E011,revenue,ridge,2026-11,sin_annual,-128151.58622954071,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E011,revenue,ridge,2026-11,cos_annual,224708.62745736842,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E011,revenue,ridge,2026-11,sin_semiannual,-5642.315931641894,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E011,revenue,ridge,2026-11,cos_semiannual,8824.751419779484,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E011,revenue,ridge,2026-11,intercept,4480008.887119393,BRL,"Intercepto matemático, não receita inicial observada."
+E011,profit,ridge,2026-11,time_years,-219675.7758398793,BRL/ano,Coeficiente aditivo; manter demais funções constantes.
+E011,profit,ridge,2026-11,sin_annual,-69342.11940223988,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E011,profit,ridge,2026-11,cos_annual,80898.91902297916,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E011,profit,ridge,2026-11,sin_semiannual,-17479.012456736495,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E011,profit,ridge,2026-11,cos_semiannual,-3504.9449332464137,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E011,profit,ridge,2026-11,intercept,485309.10617712734,BRL,"Intercepto matemático, não receita inicial observada."
+E012,revenue,ridge,2026-11,time_years,406134.1776059613,BRL/ano,Coeficiente aditivo; manter demais funções constantes.
+E012,revenue,ridge,2026-11,sin_annual,-266501.85920535476,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E012,revenue,ridge,2026-11,cos_annual,521581.6901305048,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E012,revenue,ridge,2026-11,sin_semiannual,56005.95223291884,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E012,revenue,ridge,2026-11,cos_semiannual,8593.16573273391,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E012,revenue,ridge,2026-11,intercept,7035471.500558304,BRL,"Intercepto matemático, não receita inicial observada."
+E012,profit,ridge,2026-11,time_years,66175.24491444933,BRL/ano,Coeficiente aditivo; manter demais funções constantes.
+E012,profit,ridge,2026-11,sin_annual,-88716.3105514865,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E012,profit,ridge,2026-11,cos_annual,157826.38112098016,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E012,profit,ridge,2026-11,sin_semiannual,16278.870080166984,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E012,profit,ridge,2026-11,cos_semiannual,-4599.1086520646295,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E012,profit,ridge,2026-11,intercept,385166.128736896,BRL,"Intercepto matemático, não receita inicial observada."
+E013,revenue,ridge,2026-11,time_years,-8809.233706601348,BRL/ano,Coeficiente aditivo; manter demais funções constantes.
+E013,revenue,ridge,2026-11,sin_annual,-46342.87716650004,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E013,revenue,ridge,2026-11,cos_annual,80055.6003445733,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E013,revenue,ridge,2026-11,sin_semiannual,4470.489381812293,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E013,revenue,ridge,2026-11,cos_semiannual,6595.107950350099,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E013,revenue,ridge,2026-11,intercept,822557.3868855692,BRL,"Intercepto matemático, não receita inicial observada."
+E013,profit,ridge,2026-11,time_years,-45835.12206287518,BRL/ano,Coeficiente aditivo; manter demais funções constantes.
+E013,profit,ridge,2026-11,sin_annual,-20711.0549271432,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E013,profit,ridge,2026-11,cos_annual,36319.24630039139,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E013,profit,ridge,2026-11,sin_semiannual,-242.04968902704243,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E013,profit,ridge,2026-11,cos_semiannual,5740.5407390657265,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E013,profit,ridge,2026-11,intercept,80478.9836545863,BRL,"Intercepto matemático, não receita inicial observada."
+E014,revenue,ridge,2026-11,time_years,75130.35406692425,BRL/ano,Coeficiente aditivo; manter demais funções constantes.
+E014,revenue,ridge,2026-11,sin_annual,-84096.8027557561,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E014,revenue,ridge,2026-11,cos_annual,159088.34579165655,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E014,revenue,ridge,2026-11,sin_semiannual,11184.600911384152,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E014,revenue,ridge,2026-11,cos_semiannual,11264.440905154219,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E014,revenue,ridge,2026-11,intercept,1360827.7851763293,BRL,"Intercepto matemático, não receita inicial observada."
+E014,profit,ridge,2026-11,time_years,10064.143894004708,BRL/ano,Coeficiente aditivo; manter demais funções constantes.
+E014,profit,ridge,2026-11,sin_annual,-33961.689830975265,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E014,profit,ridge,2026-11,cos_annual,72039.19673101648,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E014,profit,ridge,2026-11,sin_semiannual,2697.680220021263,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E014,profit,ridge,2026-11,cos_semiannual,6165.2884288117075,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E014,profit,ridge,2026-11,intercept,59633.00252462739,BRL,"Intercepto matemático, não receita inicial observada."
+E015,revenue,ridge,2026-11,time_years,-23615.021518350364,BRL/ano,Coeficiente aditivo; manter demais funções constantes.
+E015,revenue,ridge,2026-11,sin_annual,-150666.95286153315,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E015,revenue,ridge,2026-11,cos_annual,223894.1539036015,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E015,revenue,ridge,2026-11,sin_semiannual,-28388.14570128985,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E015,revenue,ridge,2026-11,cos_semiannual,-5772.582562499562,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E015,revenue,ridge,2026-11,intercept,2401752.5932153645,BRL,"Intercepto matemático, não receita inicial observada."
+E015,profit,ridge,2026-11,time_years,-105501.11650946786,BRL/ano,Coeficiente aditivo; manter demais funções constantes.
+E015,profit,ridge,2026-11,sin_annual,-52588.64706748716,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E015,profit,ridge,2026-11,cos_annual,74021.37577009447,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E015,profit,ridge,2026-11,sin_semiannual,-9708.421943808813,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E015,profit,ridge,2026-11,cos_semiannual,-2120.8454913744763,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E015,profit,ridge,2026-11,intercept,286950.39126522536,BRL,"Intercepto matemático, não receita inicial observada."
+E016,revenue,ridge,2026-11,time_years,229627.91309058043,BRL/ano,Coeficiente aditivo; manter demais funções constantes.
+E016,revenue,ridge,2026-11,sin_annual,-277713.0384599823,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E016,revenue,ridge,2026-11,cos_annual,493300.53370539815,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E016,revenue,ridge,2026-11,sin_semiannual,-47739.35225014658,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E016,revenue,ridge,2026-11,cos_semiannual,42656.10954966526,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E016,revenue,ridge,2026-11,intercept,3957607.212120119,BRL,"Intercepto matemático, não receita inicial observada."
+E016,profit,ridge,2026-11,time_years,32790.02070776282,BRL/ano,Coeficiente aditivo; manter demais funções constantes.
+E016,profit,ridge,2026-11,sin_annual,-102031.8079437304,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E016,profit,ridge,2026-11,cos_annual,154012.10959730242,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E016,profit,ridge,2026-11,sin_semiannual,-29898.273782481323,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E016,profit,ridge,2026-11,cos_semiannual,4880.611437301529,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E016,profit,ridge,2026-11,intercept,293655.7352885154,BRL,"Intercepto matemático, não receita inicial observada."
+E017,revenue,ridge,2026-11,time_years,-31718.52448986158,BRL/ano,Coeficiente aditivo; manter demais funções constantes.
+E017,revenue,ridge,2026-11,sin_annual,539644.9132286059,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E017,revenue,ridge,2026-11,cos_annual,-318018.8004851995,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E017,revenue,ridge,2026-11,sin_semiannual,-30969.602640719884,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E017,revenue,ridge,2026-11,cos_semiannual,-2059.2995271380946,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E017,revenue,ridge,2026-11,intercept,3015691.941491949,BRL,"Intercepto matemático, não receita inicial observada."
+E017,profit,ridge,2026-11,time_years,-129534.72538028074,BRL/ano,Coeficiente aditivo; manter demais funções constantes.
+E017,profit,ridge,2026-11,sin_annual,189800.99717527968,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E017,profit,ridge,2026-11,cos_annual,-106113.74773119847,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E017,profit,ridge,2026-11,sin_semiannual,-4249.711429018589,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E017,profit,ridge,2026-11,cos_semiannual,5791.1899798576915,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E017,profit,ridge,2026-11,intercept,425233.3574281557,BRL,"Intercepto matemático, não receita inicial observada."
+E018,revenue,ridge,2026-11,time_years,251320.76183565074,BRL/ano,Coeficiente aditivo; manter demais funções constantes.
+E018,revenue,ridge,2026-11,sin_annual,1006736.0412245832,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E018,revenue,ridge,2026-11,cos_annual,-563361.5571829475,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E018,revenue,ridge,2026-11,sin_semiannual,-62405.79465895297,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E018,revenue,ridge,2026-11,cos_semiannual,-11366.013693057106,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E018,revenue,ridge,2026-11,intercept,4731959.080129913,BRL,"Intercepto matemático, não receita inicial observada."
+E018,profit,ridge,2026-11,time_years,41591.06209939223,BRL/ano,Coeficiente aditivo; manter demais funções constantes.
+E018,profit,ridge,2026-11,sin_annual,352425.79529431695,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E018,profit,ridge,2026-11,cos_annual,-203391.8026149412,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E018,profit,ridge,2026-11,sin_semiannual,-21835.81789842068,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E018,profit,ridge,2026-11,cos_semiannual,-9393.136941020719,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E018,profit,ridge,2026-11,intercept,467807.54059849173,BRL,"Intercepto matemático, não receita inicial observada."
+E019,revenue,ridge,2026-11,time_years,-20454.29080733037,BRL/ano,Coeficiente aditivo; manter demais funções constantes.
+E019,revenue,ridge,2026-11,sin_annual,-56123.48271964936,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E019,revenue,ridge,2026-11,cos_annual,89479.3201004432,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E019,revenue,ridge,2026-11,sin_semiannual,-11175.107454250663,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E019,revenue,ridge,2026-11,cos_semiannual,-1570.4036848931453,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E019,revenue,ridge,2026-11,intercept,1692219.0686216122,BRL,"Intercepto matemático, não receita inicial observada."
+E019,profit,ridge,2026-11,time_years,-77099.27249107868,BRL/ano,Coeficiente aditivo; manter demais funções constantes.
+E019,profit,ridge,2026-11,sin_annual,-26945.831971716518,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E019,profit,ridge,2026-11,cos_annual,35019.687598408564,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E019,profit,ridge,2026-11,sin_semiannual,-6769.34094157316,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E019,profit,ridge,2026-11,cos_semiannual,1099.4363565025917,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E019,profit,ridge,2026-11,intercept,182713.1809789683,BRL,"Intercepto matemático, não receita inicial observada."
+E020,revenue,ridge,2026-11,time_years,144195.33245846326,BRL/ano,Coeficiente aditivo; manter demais funções constantes.
+E020,revenue,ridge,2026-11,sin_annual,-106782.93266172257,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E020,revenue,ridge,2026-11,cos_annual,188276.09735649909,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E020,revenue,ridge,2026-11,sin_semiannual,-22491.149906606497,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E020,revenue,ridge,2026-11,cos_semiannual,2550.541113649911,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E020,revenue,ridge,2026-11,intercept,2718116.489305584,BRL,"Intercepto matemático, não receita inicial observada."
+E020,profit,ridge,2026-11,time_years,17923.984527626766,BRL/ano,Coeficiente aditivo; manter demais funções constantes.
+E020,profit,ridge,2026-11,sin_annual,-36128.22805283382,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E020,profit,ridge,2026-11,cos_annual,64193.31645228667,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E020,profit,ridge,2026-11,sin_semiannual,-8671.87360932513,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E020,profit,ridge,2026-11,cos_semiannual,-2543.3599368411906,BRL por unidade da função periódica,Coeficiente aditivo; manter demais funções constantes.
+E020,profit,ridge,2026-11,intercept,164390.59390291394,BRL,"Intercepto matemático, não receita inicial observada."
